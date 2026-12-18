@@ -1,6 +1,6 @@
 # Dirty Wrap (CVE-2026-145930) — close it in 2 lines
 
-**Video:** [Ubuntu Hasn't Fixed This Yet. I Did. 2 Lines.](https://youtu.be/HqrHZIBY8ME)
+**Video:** [Ubuntu Hasn't Fixed This Yet. I Did. 2 Lines.](https://youtu.be/HqrHZIBY8ME)  
 **Tested on:** Ubuntu 24.04 LTS, official cloud image, kernel `6.8.0-155-generic` — our own lab machine, 18 Dec 2026.
 
 ## What it is
