@@ -2,6 +2,8 @@
 
 From the video: **[Outlook and Teams Went Dark for a Day. No Hacker. So What Really Broke?](https://youtu.be/L0Kn2upgb24)**
 
+Short: [I Rebuilt the Microsoft 365 Crash. "Just Restart It" Made It Worse.](https://youtube.com/shorts/qrpcJIr8Y50)
+
 On 12 November 2026 Outlook, Teams and other Microsoft 365 services stopped working for a very large part of the world for about a day. Nobody hacked anything (Microsoft's own report).
 You can't fix their servers. You can make sure your work doesn't stop with theirs.
 
