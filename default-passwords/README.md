@@ -1,6 +1,7 @@
 # Nobody Picked Them — close the 5 doors
 
 From the video: **[Nobody Picked Them. 80% Were Hacked in 24 Hours.](https://youtu.be/pDLSZZ0-OUc)**
+
 Short: [320 Fake Servers Online. 80% Hacked in 24 Hours.](https://youtube.com/shorts/pYEqHab5WkU)
 
 Nobody chooses you. Software scans the internet and keeps whatever works.
